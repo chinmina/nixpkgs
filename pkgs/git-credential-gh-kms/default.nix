@@ -9,22 +9,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "1jflcaybhj2dvc2gxpz6am0xwp3vanwcvnvk5npwvwbma86ml68b";
-    aarch64-linux = "169j8nswniwwcbhchvc1iiqx6xk08ym1wzw0hjdbjz8g7sg496md";
-    x86_64-darwin = "06chnhpkfxx3khb2pby2vahdq33r5kkbp5ly2a5fpcxnz3kfng91";
-    aarch64-darwin = "1q1d8vp1620ya9wzqrb9kq9rw63nmzrbnb61s53swxlzpimslgv0";
+    x86_64-linux = "1372dcb0cxf4p798yg4km5g7zm0dfwsaxaqaddhw8b2fiw9f4lxk";
+    aarch64-linux = "0pp2p36z62ajx8w5jmhsxnyxgv1km9px38rikpgry0gvmvd5bcsm";
+    x86_64-darwin = "164ykqjwrp27skcww84bj3fkjbvlpjy5y910hhs9rapvnmfanqfy";
+    aarch64-darwin = "0wp816cgc261wfckyfy3js35p9mnjyz2d65hm7n3nbmwri7h52xm";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/chinmina/git-credential-gh-kms/releases/download/v1.0.1/git-credential-gh-kms_linux_amd64.tar.gz";
-    aarch64-linux = "https://github.com/chinmina/git-credential-gh-kms/releases/download/v1.0.1/git-credential-gh-kms_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/chinmina/git-credential-gh-kms/releases/download/v1.0.1/git-credential-gh-kms_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/chinmina/git-credential-gh-kms/releases/download/v1.0.1/git-credential-gh-kms_darwin_arm64.tar.gz";
+    x86_64-linux = "https://github.com/chinmina/git-credential-gh-kms/releases/download/v1.0.2/git-credential-gh-kms_linux_amd64.tar.gz";
+    aarch64-linux = "https://github.com/chinmina/git-credential-gh-kms/releases/download/v1.0.2/git-credential-gh-kms_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/chinmina/git-credential-gh-kms/releases/download/v1.0.2/git-credential-gh-kms_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/chinmina/git-credential-gh-kms/releases/download/v1.0.2/git-credential-gh-kms_darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "git-credential-gh-kms";
-  version = "1.0.1";
+  version = "1.0.2";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
