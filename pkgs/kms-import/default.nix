@@ -9,22 +9,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "05dbcdw9nali0ajaaazx9jv6q0lsa33ardrdsr4h0661pb7p1ikd";
-    aarch64-linux = "0gahbkbdf4zd0fywnjjkn0nmh153q09hzhy6sa42caij45q63ca7";
-    x86_64-darwin = "061gx30w4kpvdrjmbdzfr3m47kl5ywhg2pvx546mm979jzka03yk";
-    aarch64-darwin = "1vwnaws6s6pf424jcyi7xplrni6hv6cvf9lyzvin8mha44qnqhw8";
+    x86_64-linux = "10x421n8n4ffdzl8ykpjjp4b9yjc1yvbjzh4qvrczdhip7npdpz8";
+    aarch64-linux = "1bdsw5j6hhzmsw31n8g14chnr9xk30y3h5zbnrl59hw4khancvs4";
+    x86_64-darwin = "168kx9wiz87nc0n5hqbx6rxm1cap4qqm8701zbxjr27rs7f4r7jp";
+    aarch64-darwin = "0jq12nz73qf1y16cv3lrhlx6lcwfh3vhrrdh4rlng9if072b3475";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/chinmina/kms-import/releases/download/v1.2.3/kms-import_linux_amd64.tar.gz";
-    aarch64-linux = "https://github.com/chinmina/kms-import/releases/download/v1.2.3/kms-import_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/chinmina/kms-import/releases/download/v1.2.3/kms-import_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/chinmina/kms-import/releases/download/v1.2.3/kms-import_darwin_arm64.tar.gz";
+    x86_64-linux = "https://github.com/chinmina/kms-import/releases/download/v1.2.4/kms-import_linux_amd64.tar.gz";
+    aarch64-linux = "https://github.com/chinmina/kms-import/releases/download/v1.2.4/kms-import_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/chinmina/kms-import/releases/download/v1.2.4/kms-import_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/chinmina/kms-import/releases/download/v1.2.4/kms-import_darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "kms-import";
-  version = "1.2.3";
+  version = "1.2.4";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
